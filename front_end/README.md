@@ -1,6 +1,6 @@
-# Content Rating & Verification System
+# PERMAGRADE.AI
 
-A decentralized content rating system built on Arweave blockchain and AO (Arweave Operating System) that provides verifiable content analysis with trusted execution environment (TEE) attestation.
+A decentralized content rating system built on Arweave blockchain and AO that provides verifiable content analysis with trusted execution environment (TEE) attestation.
 
 ## Features
 
