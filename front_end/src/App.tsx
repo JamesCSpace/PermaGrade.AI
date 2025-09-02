@@ -60,7 +60,7 @@ const App: React.FC = () => {
           WebkitTextFillColor: "transparent",
           backgroundClip: "text"
         }}>
-          Content Rating & Verification System
+          Permagrade.AI
         </h1>
         
         <div style={{ 
